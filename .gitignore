@@ -1,6 +1,9 @@
-package-lock.json
+﻿package-lock.json
 node_modules
 .env
 pnpm-lock.yaml
 .next
 dist
+.env.local
+.env.local.example
+app/.env.local
